@@ -23,7 +23,7 @@ The report also lists **unused driver entries**: driver settings under
 `Services\Class` that no device points to any more.
 
 For the Sony VAIO VPCW11S1E, DevScan knows each chip by its PCI/USB id and
-says what to do about it (nearly always: run `VAIOSETUP.EXE`). DevScan only
+says what to do about it (nearly always: run WIN98PC's `SETUP.EXE`). DevScan only
 reports; it changes nothing.
 
 ### How it reads the data
